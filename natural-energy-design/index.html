@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Six Voices on 2050｜Natural Energy Design 2026 Homework</title>
+<meta name="description" content="Natural Energy Design 2026 (Tohoku University) homework: read six fictional voices on rural Japan and energy in 2050, and answer as the seventh. 自然エネルギーデザイン学 2026 宿題。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:         #3c3c3c;   /* 濃グレー */
+  --ink:        #9fa1a1;   /* 地の上の基本文字（薄色） */
+  --ink-muted:  #FFFFFF;   /* 地の上の補助文字 */
+  --primary:    #cbbf34;   /* くすんだ金 */
+  --primary-lt: #978f48;   /* くすんだ金の明色 */
+  --accent:     #90c2cf;   /* くすんだ青 */
+  /* カード（白面） */
+  --surface:    #FFFFFF;
+  --text:       #3c3c3c;
+  --muted:      #5D5D5D;
+  --border:     #c5c6c6;
+  --panel:      #e4e5e5;
+}
+* { box-sizing:border-box; margin:0; padding:0; -webkit-tap-highlight-color:transparent; }
+body { background:var(--bg); font-family:'Noto Sans JP',system-ui,sans-serif; color:var(--ink);
+  padding:24px 16px 60px; line-height:1.85; }
+.wrap { max-width:760px; margin:0 auto; }
+.kicker { font-size:11px; font-weight:700; letter-spacing:.22em; color:var(--ink-muted); margin-bottom:10px; }
+.title-row { display:flex; gap:12px; align-items:stretch; margin-bottom:6px; }
+.bar { width:6px; border-radius:3px; background:var(--primary); flex-shrink:0; }
+h1 { font-size:24px; font-weight:900; line-height:1.4; letter-spacing:-.01em; color:#FFFFFF; }
+.subtitle { font-size:14px; color:var(--ink-muted); margin-top:4px; font-weight:700; }
+.byline { font-size:12.5px; color:var(--ink); margin-top:8px; line-height:1.7; }
+.chapter { margin-top:34px; }
+.ch-num { display:inline-block; font-size:11px; font-weight:900; letter-spacing:.18em; color:var(--primary);
+  border:1px solid var(--primary); border-radius:999px; padding:2px 11px; margin-bottom:4px; }
+.chapter h2 { font-size:20px; font-weight:900; color:#FFFFFF; line-height:1.4; }
+.card { background:var(--surface); border:1px solid rgba(0,0,0,.35); border-radius:12px;
+  box-shadow:0 2px 10px rgba(0,0,0,.35); padding:18px 18px; margin:16px 0; color:var(--text); }
+.card h2 { font-size:16px; font-weight:900; margin-bottom:8px; display:flex; align-items:center; gap:8px; }
+.card h2::before { content:""; width:5px; height:20px; border-radius:2.5px; background:var(--primary); }
+.card p, .card li { font-size:14px; }
+.card ol { padding-left:1.4em; }
+.note { background:#ecf6fb; border:1px solid #b9d6e8; border-left:5px solid var(--accent);
+  border-radius:10px; padding:13px 15px; font-size:13px; color:var(--text); margin:14px 0; }
+.legend { display:grid; grid-template-columns:1fr 1fr; gap:4px 14px; font-size:13.5px; margin-top:8px; }
+@media (max-width:560px){ .legend { grid-template-columns:1fr; } }
+.toc a { display:flex; gap:9px; align-items:baseline; padding:7px 4px; font-size:14.5px; font-weight:700;
+  color:var(--text); text-decoration:none; border-bottom:1px solid var(--border); }
+.toc a:last-child { border-bottom:none; }
+.toc .n { color:var(--primary); font-weight:900; flex-shrink:0; }
+.controls { display:flex; gap:10px; margin:18px 0 6px; }
+.controls button { font-family:inherit; font-size:12.5px; font-weight:700; padding:7px 16px;
+  border-radius:999px; border:1px solid rgba(0,0,0,.35); background:var(--surface); color:var(--primary-lt); cursor:pointer; }
+details.q { background:var(--surface); border:1px solid rgba(0,0,0,.35); border-radius:12px;
+  box-shadow:0 2px 10px rgba(0,0,0,.35); margin:14px 0; overflow:hidden; color:var(--text); }
+details.q > summary { list-style:none; cursor:pointer; padding:16px 18px; display:flex; gap:12px;
+  align-items:flex-start; font-size:16px; font-weight:900; line-height:1.5; }
+details.q > summary::-webkit-details-marker { display:none; }
+.qnum { width:30px; height:30px; border-radius:50%; background:var(--primary); color:#fff;
+  font-size:14px; display:flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:2px; }
+.chev { margin-left:auto; color:var(--muted); transition:transform .2s; flex-shrink:0; margin-top:4px; }
+details[open] .chev { transform:rotate(90deg); }
+.q-body { padding:0 18px 18px; }
+.q-audio { background:var(--panel); border-radius:10px; padding:10px 12px; margin-bottom:6px; }
+.q-audio .lab { font-size:11.5px; font-weight:700; color:var(--muted); margin-bottom:4px; }
+audio { width:100%; height:38px; }
+.persp { border-top:1px solid var(--border); padding:14px 0 4px; }
+.persp h3 { font-size:15px; font-weight:900; color:var(--text); margin-bottom:6px; }
+.persp p { font-size:14px; margin-bottom:10px; }
+.tag { display:inline-block; font-size:10.5px; font-weight:700; padding:1px 9px; border-radius:999px;
+  margin-right:7px; position:relative; top:-1px; white-space:nowrap; }
+.tag.f { background:rgba(144,194,207,.30); color:#2b6a7c; }
+.tag.o { background:rgba(203,191,52,.22); color:#8a6d1f; }
+.cta { display:block; text-align:center; background:var(--primary-lt); color:#fff; font-weight:700;
+  font-size:15px; padding:13px 20px; border-radius:999px; text-decoration:none; margin:10px 0;
+  box-shadow:0 4px 14px rgba(0,0,0,.4); }
+table.wk { width:100%; border-collapse:collapse; font-size:12.5px; margin-top:10px; }
+table.wk th, table.wk td { border:1px solid var(--border); padding:7px 9px; text-align:left; vertical-align:top; }
+table.wk th { background:var(--primary-lt); color:#fff; font-weight:700; }
+footer { margin-top:36px; text-align:center; font-size:12px; color:var(--ink-muted); }
+footer a { color:var(--primary); font-weight:700; text-decoration:none; }
+@media print { details.q { break-inside:avoid; } details.q:not([open]) .q-body { display:block; } .controls,.q-audio { display:none; } }
+
+.lang-sw { text-align:right; font-size:12px; margin-bottom:10px; }
+.lang-sw button { font-family:inherit; font-size:12px; font-weight:700; padding:5px 14px; border-radius:999px;
+  border:1px solid rgba(255,255,255,.35); background:transparent; color:#FFFFFF; cursor:pointer; }
+.ja { color:var(--muted); font-size:13px; }
+.persp p.ja { font-size:13px; margin-bottom:8px; }
+.persp .jab { background:var(--panel); border-radius:8px; padding:9px 11px 3px; margin:2px 0 8px; }
+body.no-ja .ja, body.no-ja .jab { display:none; }
+.persp h3 small, summary small, .toc small, .legend small { font-weight:400; color:var(--muted); font-size:12px; margin-left:6px; }
+a.ref { color:#2b6a7c; text-decoration:none; font-weight:700; }
+ol.src { padding-left:1.6em; }
+ol.src li { font-size:12px; line-height:1.6; margin-bottom:6px; word-break:break-all; }
+ol.src a { color:#2b6a7c; }
+.todo { background:#fff6d6; border:1px dashed #c6a44a; border-radius:8px; padding:8px 12px; font-size:13px; color:#3c3c3c; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="lang-sw"><button onclick="document.body.classList.toggle('no-ja'); this.textContent = document.body.classList.contains('no-ja') ? '日本語を表示' : 'Hide Japanese'">Hide Japanese</button></div>
+
+<header>
+  <div class="kicker">NATURAL ENERGY DESIGN 2026 — HOMEWORK</div>
+  <div class="title-row">
+    <div class="bar"></div>
+    <div>
+      <h1>Six Voices on 2050</h1>
+      <div class="subtitle">Read six voices. Answer as the seventh.　<span class="ja" style="color:#fff;font-weight:400;">6つの声を読み、7人目として答える</span></div>
+      <div class="byline">Due December 18, 2026, at the start of class　締切：12月18日 授業開始時<br>Institute of Fluid Science, Tohoku University　Anna Suzuki</div>
+    </div>
+  </div>
+</header>
+
+<div class="card">
+  <h2>How this works</h2>
+  <p>Six fictional people answer four questions about the year 2050. You read them, doubt them, and answer as the seventh voice: you. On December 18 your group uses these answers to decide who lives in Naruko in 2050.</p>
+  <ol style="margin-top:8px;">
+    <li>Read the six voices for each question.</li>
+    <li>Choose <b>two or more</b> questions and answer as <b>the seventh voice</b>.</li>
+    <li>Label every sentence you write: <b>fact / hearsay / opinion</b> (see “How to write your answer” below).</li>
+    <li>Choose the <b>one claim you doubt most</b>. Check it in a primary source. Write what you found, and where.</li>
+  </ol>
+  <p class="ja" style="margin-top:10px;">6人の架空の人物が、2050年についての4つの問いに答えます。読んで、疑って、7人目（あなた）として答えてください。12/18の授業で、班ごとにこの答えを使って「2050年の鳴子に住むのは誰か」を決めます。<br>① 問いごとに6つの声を読む　② 2問以上を選び7人目として答える　③ 書いた文ごとに 事実／伝聞／意見 を区別する　④ 一番疑わしい主張を1つ選び、一次情報で確かめる</p>
+</div>
+
+<div class="note">
+  <b>💡 Before you read</b>: These voices were written with generative AI. They are not real people. Each voice separates a <b>Fact</b> (something that can be checked, with a source number) from an <b>Opinion</b> (an interpretation, prediction or value judgment from that standpoint). The opinions are <b>thought experiments</b>: what a person in that position might say. Even the “facts” are summaries made by AI, so treat them as hearsay until you have checked them yourself.
+  <div class="ja" style="margin-top:6px;">これらの声は生成AIで書いたもので、実在の人物ではありません。「事実」（出典番号つき・確かめられること）と「意見」（その立場からの解釈・予測・価値判断）を分けています。意見は思考実験です。「事実」もAIによる要約なので、自分で確かめるまでは伝聞として扱ってください。</div>
+</div>
+
+<div class="card">
+  <h2>The six voices</h2>
+  <div class="legend">
+    <div>1. 🏛️ Government officer<small class="ja">政府の地方創生担当</small></div>
+    <div>2. ⚡ Energy systems engineer<small class="ja">エネルギーシステム技術者</small></div>
+    <div>3. 💰 Investor<small class="ja">地域に投資する投資家</small></div>
+    <div>4. 🧑‍🔬 AI researcher<small class="ja">AI研究者</small></div>
+    <div>5. 📜 Historian<small class="ja">歴史学者</small></div>
+    <div>6. 🏡 Moved from a city<small class="ja">都市から地方に移住した30代</small></div>
+  </div>
+</div>
+
+<div class="card toc">
+  <h2>The four questions</h2>
+  <a href="#q1"><span class="n">❶</span><span>What will rural Japan look like in 2050?<small class="ja">2050年、日本の地方はどうなっているか</small></span></a>
+  <a href="#q2"><span class="n">❷</span><span>In energy, what will change and what will not?<small class="ja">エネルギーで変わるもの、変わらないもの</small></span></a>
+  <a href="#q3"><span class="n">❸</span><span>Where will people live, and how will they work?<small class="ja">人はどこに住み、どう働いているか</small></span></a>
+  <a href="#q4"><span class="n">❹</span><span>What makes a place worth living in?<small class="ja">「住みたい場所」の条件は何か</small></span></a>
+</div>
+
+<div class="controls">
+  <button onclick="document.querySelectorAll('details.q').forEach(d=>d.open=true)">Open all</button>
+  <button onclick="document.querySelectorAll('details.q').forEach(d=>d.open=false)">Close all</button>
+</div>
+<details class="q" id="q1">
+<summary><span class="qnum">1</span><span>What will rural Japan look like in 2050?<small class="ja">2050年、日本の地方はどうなっているか</small></span><span class="chev">▶</span></summary>
+<div class="q-body">
+<div class="persp"><h3>🏛️ Government officer<small class="ja">政府の地方創生担当</small></h3>
+<p><span class="tag f">Fact</span>The national institute for population research projects that Japan's population will fall from 126.1 million in 2020 to 104.7 million in 2050, and that people aged 65 or over will rise from 28.6% to 37.1% <sup><a class="ref" href="#src-1">[1]</a></sup><sup><a class="ref" href="#src-2">[2]</a></sup>. The government's "Regional Revitalization 2.0" basic concept (Cabinet decision, June 2025) says it will face population decline directly and take adaptation measures so that society keeps working <sup><a class="ref" href="#src-3">[3]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>We can no longer promise to stop the decline. By 2050 the goal is different: fewer people, but services that still work. Clinics, schools and shops will be gathered into hubs, and the places between them will be connected digitally. Rural Japan will be smaller, and better organized.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>国の人口研究機関の推計では、日本の人口は2020年の1億2,615万人から2050年に1億469万人へ、65歳以上の割合は28.6%から37.1%になる <sup><a class="ref" href="#src-1">[1]</a></sup><sup><a class="ref" href="#src-2">[2]</a></sup>。「地方創生2.0基本構想」（2025年6月閣議決定）は、人口減少を正面から受け止め、社会が機能するための適応策を講じるとしている <sup><a class="ref" href="#src-3">[3]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>減少を止めるとはもう約束できない。2050年の目標は「人は少ないが、サービスは回っている」こと。診療所・学校・店は拠点に集め、その間はデジタルでつなぐ。地方は小さくなるが、今より整理されている。</p></div></div>
+<div class="persp"><h3>⚡ Energy systems engineer<small class="ja">エネルギーシステム技術者</small></h3>
+<p><span class="tag f">Fact</span>Japan's 7th Strategic Energy Plan (February 2025) expects electricity generation of about 1.1–1.2 trillion kWh in fiscal 2040, up from 985 billion kWh in fiscal 2023, with renewables supplying 40–50% <sup><a class="ref" href="#src-4">[4]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>Most of that renewable energy has to be built in rural areas, because that is where the land, water, wind and heat are. In 2050 the countryside is Japan's power plant. The open question is whether the countryside only hosts the machines, or also uses the energy and keeps the income.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>第7次エネルギー基本計画（2025年2月）は、2040年度の発電電力量を1.1〜1.2兆kWh程度（2023年度は9,854億kWh）、再エネ比率を4〜5割程度と見込む <sup><a class="ref" href="#src-4">[4]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>その再エネの大半は地方につくるしかない。土地も水も風も熱も地方にあるからだ。2050年の地方は日本の発電所になる。問題は、地方が機械を置かれるだけなのか、エネルギーを使い収入も残せるのか、である。</p></div></div>
+<div class="persp"><h3>💰 Investor<small class="ja">地域に投資する投資家</small></h3>
+<p><span class="tag f">Fact</span>Osaki City, which includes Naruko, is projected to shrink from 127,330 people in 2020 to 87,340 in 2050 <sup><a class="ref" href="#src-5">[5]</a></sup>. The Naruko Onsen area had 5,368 people in 2,362 households in the 2020 census <sup><a class="ref" href="#src-6">[6]</a></sup>, and 4,528 people in 2,339 households in the resident register of June 2026 <sup><a class="ref" href="#src-7">[7]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>Money goes where cash flow can be predicted for 15 to 20 years. A town that loses a third of its customers is a hard place to invest. But a place with a real resource and one committed operator will still attract funds. By 2050 I expect a few rural places to do very well and most to receive nothing. The gap between rural places will be larger than the gap between city and country.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>鳴子を含む大崎市の人口は、2020年の127,330人から2050年に87,340人になると推計されている <sup><a class="ref" href="#src-5">[5]</a></sup>。鳴子温泉地域は2020年国勢調査で5,368人・2,362世帯 <sup><a class="ref" href="#src-6">[6]</a></sup>、2026年6月の住民基本台帳で4,528人・2,339世帯 <sup><a class="ref" href="#src-7">[7]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>お金は15〜20年先まで収入が読める所に行く。客が3分の1減る町は投資しにくい。ただ、本物の資源と腹を決めた事業者がいる所には資金が集まる。2050年には、ごく一部の地方がとてもうまくいき、大半には何も来ない。都市と地方の差より、地方どうしの差の方が大きくなる。</p></div></div>
+<div class="persp"><h3>🧑‍🔬 AI researcher<small class="ja">AI研究者</small></h3>
+<p><span class="tag f">Fact</span>The same basic concept lists the rapid progress of AI and digital technology as a "tailwind" for rural areas, and sets a target that every municipality will use AI or digital tools to solve local problems <sup><a class="ref" href="#src-3">[3]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>By 2050 much desk work is done by AI, and translation, tutoring and medical advice are available anywhere. That removes many reasons to live in a big city. But it does not remove the need for hands: caring, repairing, cooking, clearing snow. Rural Japan in 2050 will not be short of jobs. It will be short of people to do them.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>同じ基本構想は、AI・デジタルの急速な進展を地方の「追い風」に挙げ、AIやデジタルで地域課題の解決を図る市町村を10割にする目標を置いている <sup><a class="ref" href="#src-3">[3]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>2050年には事務仕事の多くをAIが担い、翻訳・個別指導・医療相談はどこでも受けられる。大都市に住む理由の多くが消える。しかし「手」の必要は消えない。介護、修理、料理、雪かき。2050年の地方に足りないのは仕事ではなく、それをする人だ。</p></div></div>
+<div class="persp"><h3>📜 Historian<small class="ja">歴史学者</small></h3>
+<p><span class="tag f">Fact</span>In 1890 about 70% of Japan's primary energy came from firewood and charcoal. By 1973 oil supplied 77% <sup><a class="ref" href="#src-8">[8]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>For centuries mountain villages were the country's fuel suppliers. They "declined" when cities stopped buying their fuel, not because the villages changed. Rural places have always been redefined by what outsiders want from them: fuel, rice, tourists, and now perhaps electricity. Be careful with 30-year forecasts. Almost nobody in 1990 described the countryside of 2020 correctly.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>1890年には日本の一次エネルギーの約70%が薪炭だった。1973年には石油が77%を占めた <sup><a class="ref" href="#src-8">[8]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>山村は何百年も国の燃料供給地だった。「衰退」したのは、村が変わったからではなく、都市が燃料を買わなくなったからだ。地方は常に、外の人が何を求めるか（燃料、米、観光客、そして今度は電気かもしれない）で定義し直されてきた。30年先の予測には注意がいる。1990年に2020年の地方を正しく描けた人はほとんどいない。</p></div></div>
+<div class="persp"><h3>🏡 Moved from a city<small class="ja">都市から地方に移住した30代</small></h3>
+<p><span class="tag f">Fact</span>A national support centre for people moving to rural areas received 73,003 consultations in 2025, 18.3% more than the year before and a record for the fifth year in a row <sup><a class="ref" href="#src-9">[9]</a></sup>. In 2024 the Tokyo area still gained about 119,000 more people than it lost, most of them in their late teens and twenties <sup><a class="ref" href="#src-10">[10]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>Asking about moving is not the same as moving. People like me did not move because of statistics. We moved because of one person, one house, one piece of work. In 2050 the countryside will have fewer people, but more of them will be there by choice. It will be quiet, and close. If you do not join in, it will also be lonely.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>地方移住の全国的な支援センターへの相談は2025年に73,003件で、前年比18.3%増、5年連続で過去最多だった <sup><a class="ref" href="#src-9">[9]</a></sup>。一方、2024年の東京圏は約11.9万人の転入超過で、その大半は10代後半と20代だった <sup><a class="ref" href="#src-10">[10]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>相談することと移ることは違う。私たちは統計で移ったのではない。一人の人、一軒の家、一つの仕事で移った。2050年の地方は人が減るが、自分で選んでそこにいる人の割合は増える。静かで、距離が近い。関わらなければ、孤独でもある。</p></div></div>
+</div>
+</details>
+
+<details class="q" id="q2">
+<summary><span class="qnum">2</span><span>In energy, what will change and what will not?<small class="ja">エネルギーで変わるもの、変わらないもの</small></span><span class="chev">▶</span></summary>
+<div class="q-body">
+<div class="persp"><h3>🏛️ Government officer<small class="ja">政府の地方創生担当</small></h3>
+<p><span class="tag f">Fact</span>For fiscal 2040 the Strategic Energy Plan aims at renewables 40–50%, nuclear about 20% and thermal 30–40% of electricity, and energy self-sufficiency of 30–40%, compared with 15.2% in fiscal 2023. Geothermal is to grow from 0.3% to 1–2% <sup><a class="ref" href="#src-4">[4]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>The direction is fixed: less carbon, more security. What will not change is that the national grid and national rules set the frame. Local energy projects succeed when they fit that frame, and struggle when they fight it. A community should design with the national plan, not against it.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>エネルギー基本計画は2040年度に、電源構成で再エネ4〜5割、原子力2割程度、火力3〜4割、エネルギー自給率3〜4割程度（2023年度は15.2%）を目指す。地熱は0.3%から1〜2%へ <sup><a class="ref" href="#src-4">[4]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>方向は決まっている。脱炭素と安全保障だ。変わらないのは、全国の送電網と国の制度が枠を決めること。地域のエネルギー事業は、その枠に合えば成功し、逆らえば苦しむ。集落は国の計画に「乗って」設計すべきだ。</p></div></div>
+<div class="persp"><h3>⚡ Energy systems engineer<small class="ja">エネルギーシステム技術者</small></h3>
+<p><span class="tag f">Fact</span>A household in Tohoku uses about 36.6 GJ of energy a year, against a national average of 27.8 GJ. Kerosene alone is 14.45 GJ in Tohoku and 4.33 GJ nationally (fiscal 2023 survey by the Ministry of the Environment) <sup><a class="ref" href="#src-11">[11]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>Everyone talks about electricity. In a cold region the real problem is heat. What will not change is winter. What will change is how we meet it: insulation first, then heat pumps, then shared heat from hot springs or wood. The cheapest energy is the energy a warm house does not need. A community that only plans power generation has solved the smaller half.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>東北の世帯は年間約36.6 GJのエネルギーを使う（全国平均27.8 GJ）。灯油だけで東北は14.45 GJ、全国は4.33 GJ（環境省・令和5年度調査）<sup><a class="ref" href="#src-11">[11]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>みな電気の話をするが、寒冷地の本当の問題は熱だ。変わらないのは冬。変わるのは冬への備え方で、まず断熱、次にヒートポンプ、そして温泉熱や木質の熱の共同利用。一番安いエネルギーは、暖かい家が「使わずに済む」エネルギーである。発電だけを計画した集落は、小さい方の半分しか解いていない。</p></div></div>
+<div class="persp"><h3>💰 Investor<small class="ja">地域に投資する投資家</small></h3>
+<p><span class="tag f">Fact</span>Under Japan's feed-in schemes, new geothermal plants under 1,000 kW receive 40 yen/kWh for 15 years (fiscal 2026), and small hydro under 200 kW receives 34 yen/kWh for 20 years <sup><a class="ref" href="#src-12">[12]</a></sup><sup><a class="ref" href="#src-13">[13]</a></sup>. The government's cost review assumes a capacity factor of 83% for geothermal and 15.8% for home solar <sup><a class="ref" href="#src-14">[14]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>Those prices are why small geothermal exists today. What will change: the support will end. The government already speaks of renewables "standing on their own". By 2050 a community plant must sell power and heat at a price neighbours will pay. What will not change: somebody must carry the risk of drilling a well that finds nothing. Until a community answers "who holds that risk?", it has a picture, not a project.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>固定価格買取等の制度では、1,000kW未満の新設地熱は40円/kWh・15年（2026年度）、200kW未満の小水力は34円/kWh・20年 <sup><a class="ref" href="#src-12">[12]</a></sup><sup><a class="ref" href="#src-13">[13]</a></sup>。国のコスト検証は設備利用率を地熱83%、住宅用太陽光15.8%と置いている <sup><a class="ref" href="#src-14">[14]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>小さな地熱が今成り立つのは、この価格のおかげだ。変わるのは、支援が終わること。国はすでに再エネの「自立化」を言っている。2050年の集落の発電所は、近所の人が払える値段で電気と熱を売らねばならない。変わらないのは、掘っても当たらない井戸のリスクを誰かが負うこと。「そのリスクを誰が持つか」に答えるまで、それは事業ではなく絵である。</p></div></div>
+<div class="persp"><h3>🧑‍🔬 AI researcher<small class="ja">AI研究者</small></h3>
+<p><span class="tag f">Fact</span>The International Energy Agency estimates that data centres used about 415 TWh of electricity in 2024, around 1.5% of world consumption, and projects about 945 TWh in 2030, slightly more than Japan uses today <sup><a class="ref" href="#src-15">[15]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>AI raises demand for electricity, and it raises the value of clean power that runs day and night. That is good news for geothermal. AI will also run the small grids: forecasting snow, shifting heat, trading surplus. In 2050 a community's energy manager may be software. What will not change is physics. Software can share energy cleverly. It cannot create it.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>国際エネルギー機関は、データセンターの電力消費を2024年に約415 TWh（世界の約1.5%）、2030年に約945 TWh（現在の日本全体をやや上回る）と見ている <sup><a class="ref" href="#src-15">[15]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>AIは電力需要を押し上げ、昼も夜も動くクリーンな電源の価値を上げる。地熱には追い風だ。AIは小さな電力網の運用も担う。雪の予測、熱の融通、余剰の取引。2050年、集落のエネルギー管理者はソフトウェアかもしれない。変わらないのは物理だ。ソフトは賢く分け合えるが、エネルギーを生み出すことはできない。</p></div></div>
+<div class="persp"><h3>📜 Historian<small class="ja">歴史学者</small></h3>
+<p><span class="tag f">Fact</span>In 1960 coal supplied 41% and oil 38% of Japan's primary energy. Thirteen years later, in 1973, oil supplied 77% <sup><a class="ref" href="#src-8">[8]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>Japan has already changed its main fuel within one generation. It happened because oil was cheaper and easier, not because anyone thought it was right. What does not change is that people choose convenience. And each time, some communities paid: coal towns, charcoal villages. Nobody asked them. Before you design the next transition, ask who pays this time, and whether they were asked.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>1960年、日本の一次エネルギーは石炭41%・石油38%だった。13年後の1973年には石油が77%になった <sup><a class="ref" href="#src-8">[8]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>日本は一世代のうちに主燃料を入れ替えた経験がある。石油が安く便利だったからで、正しいと思ったからではない。変わらないのは、人が便利を選ぶこと。そしてそのたびに、炭鉱町や炭焼きの村が代償を払った。誰も彼らに尋ねなかった。次の転換を設計する前に、今回は誰が払うのか、その人に尋ねたのかを問うべきだ。</p></div></div>
+<div class="persp"><h3>🏡 Moved from a city<small class="ja">都市から地方に移住した30代</small></h3>
+<p><span class="tag f">Fact</span>The average Japanese household used 3,911 kWh of electricity and 119 litres of kerosene in fiscal 2023 <sup><a class="ref" href="#src-16">[16]</a></sup>. In Tohoku, kerosene use per household is more than three times the national figure in energy terms <sup><a class="ref" href="#src-11">[11]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>After I moved, the kerosene bill and the snow surprised me more than anything else. Honestly, I do not care where my energy comes from, as long as the house is warm and the bill does not jump. What will not change in 2050: I want a hot bath at the end of the day. A design that forgets that is designed by someone who does not live here.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>2023年度、日本の世帯は平均で電気3,911 kWh、灯油119 Lを使った <sup><a class="ref" href="#src-16">[16]</a></sup>。東北の世帯あたり灯油消費は、熱量で全国の3倍を超える <sup><a class="ref" href="#src-11">[11]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>移住して何より驚いたのは灯油代と雪だった。正直、家が暖かく請求額が急に跳ねないなら、エネルギーの出どころは気にしない。2050年も変わらないのは、一日の終わりに熱い風呂に入りたいこと。それを忘れた設計は、ここに住んでいない人の設計だ。</p></div></div>
+</div>
+</details>
+
+<details class="q" id="q3">
+<summary><span class="qnum">3</span><span>Where will people live, and how will they work?<small class="ja">人はどこに住み、どう働いているか</small></span><span class="chev">▶</span></summary>
+<div class="q-body">
+<div class="persp"><h3>🏛️ Government officer<small class="ja">政府の地方創生担当</small></h3>
+<p><span class="tag f">Fact</span>The basic concept sets a goal of a "related population" of 10 million people (100 million in cumulative count) within ten years: people who are continuously involved with a place where they do not officially live. A "hometown resident registration" system is to be created for this <sup><a class="ref" href="#src-3">[3]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>We are moving away from counting only residents. In 2050 many people will belong to two places. A "resident" of Naruko may spend sixty days a year there and still be part of the community. When you decide how many households live in your community, decide also what "live" means.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>基本構想は、住所地以外の地域に継続的に関わる「関係人口」を10年で実人数1,000万人（延べ1億人）にする目標を掲げ、そのための「ふるさと住民登録制度」を創設するとしている <sup><a class="ref" href="#src-3">[3]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>住民だけを数える考え方から離れつつある。2050年には多くの人が2つの場所に属している。鳴子の「住民」は年に60日だけそこで過ごし、それでも集落の一員かもしれない。XX世帯を決めるとき、「住む」とは何かも一緒に決めてほしい。</p></div></div>
+<div class="persp"><h3>⚡ Energy systems engineer<small class="ja">エネルギーシステム技術者</small></h3>
+<p><span class="tag f">Fact</span>In June 2026 the Naruko Onsen area had 4,528 people in 2,339 households, which is about 1.9 people per household <sup><a class="ref" href="#src-7">[7]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>Pipes and wires hate distance. The cost of roads, water, snow removal and heat supply per household rises as houses spread out and empty. So in 2050 rural people will either live closer together than today, near a heat source, or pay much more to stay apart. Where the houses stand is an energy decision.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>2026年6月、鳴子温泉地域は4,528人・2,339世帯で、1世帯あたり約1.9人 <sup><a class="ref" href="#src-7">[7]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>配管と電線は距離を嫌う。家が散らばり空き家が増えるほど、道路・水道・除雪・熱供給の1世帯あたりの費用は上がる。だから2050年の地方の人は、熱源の近くに今より集まって住むか、離れて住むためにずっと多く払うかのどちらかになる。家がどこに建つかは、エネルギーの決定である。</p></div></div>
+<div class="persp"><h3>💰 Investor<small class="ja">地域に投資する投資家</small></h3>
+<p><span class="tag f">Fact</span>In March 2020, people aged 65 or over were 47.3% of the population in the Naruko Onsen area, against 30.0% for Osaki City as a whole <sup><a class="ref" href="#src-17">[17]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>In rural business the limit is no longer customers or capital. It is staff. An inn that cannot hire ten people closes, however full its rooms. I now ask every rural company the same question: where will your workers live, and who looks after their children? The places that answer with housing and childcare will get the workers. The rest will automate, or stop.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>2020年3月、65歳以上の割合は鳴子温泉地域で47.3%、大崎市全体で30.0%だった <sup><a class="ref" href="#src-17">[17]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>地方の事業の制約は、もう客でも資金でもない。人手だ。10人雇えない旅館は、部屋が埋まっていても閉じる。私は地方の会社に必ず同じ質問をする。働く人はどこに住み、子どもは誰が見るのか。住宅と保育で答えられる所に人が来る。ほかは自動化するか、やめるかだ。</p></div></div>
+<div class="persp"><h3>🧑‍🔬 AI researcher<small class="ja">AI研究者</small></h3>
+<p><span class="tag f">Fact</span>In a government survey for fiscal 2024, 24.6% of employees in Japan had experience of telework: 37.5% in the Tokyo area and 16.8% in regional cities <sup><a class="ref" href="#src-18">[18]</a></sup>. By industry, the fiscal 2025 survey found 74.1% in information and communications and 6.0% in accommodation and food services <sup><a class="ref" href="#src-19">[19]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>Remote work is real, but it is uneven: it belongs mostly to people who work on screens. As AI takes over screen work, the jobs that remain are the ones that need a body in a place. So I expect the opposite of the usual story. In 2050 people will choose where to live first, and then find the hands-on work that place needs.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>国の調査（2024年度）では、雇用者のうちテレワーク経験者は全国24.6%、首都圏37.5%、地方都市圏16.8% <sup><a class="ref" href="#src-18">[18]</a></sup>。業種別（2025年度調査）では情報通信業74.1%、宿泊業・飲食業6.0% <sup><a class="ref" href="#src-19">[19]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>リモートワークは本物だが偏っている。主に画面で働く人のものだ。AIが画面の仕事を引き受けるほど、残るのは「その場所に体が要る」仕事になる。だから私は通説と逆を予想する。2050年、人はまず住む場所を選び、その場所が必要とする手仕事を見つける。</p></div></div>
+<div class="persp"><h3>📜 Historian<small class="ja">歴史学者</small></h3>
+<p><span class="tag f">Fact</span>Naruko became part of Osaki City when one city and six towns merged. Its hot-spring area is a nationally designated health resort, and the city describes a "toji" culture in which farmers stayed at the springs to recover after farm work <sup><a class="ref" href="#src-20">[20]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>Living in two places is not new. Farmers once spent weeks at a hot spring after the harvest, cooking for themselves. Work and rest followed the seasons, not the clock. The fixed address and the daily commute are the short exception, perhaps a hundred years long. In its rhythm, 2050 may look more like 1950 than like 2000.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>鳴子は1市6町の合併で大崎市の一部になった。鳴子温泉郷は国民保養温泉地に指定され、市は農作業の疲れを癒やす「湯治」文化を挙げている <sup><a class="ref" href="#src-20">[20]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>二地域居住は新しくない。農家は収穫のあと何週間も温泉に滞在し、自炊した。働くことと休むことは、時計ではなく季節に従っていた。固定した住所と毎日の通勤の方が、せいぜい百年ほどの短い例外である。暮らしのリズムでは、2050年は2000年より1950年に似ているかもしれない。</p></div></div>
+<div class="persp"><h3>🏡 Moved from a city<small class="ja">都市から地方に移住した30代</small></h3>
+<p><span class="tag f">Fact</span>The same telework survey found that only 6.4% of employees in medical and welfare work had teleworked <sup><a class="ref" href="#src-19">[19]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>I kept my Tokyo job online for two years after I moved. Then I quit. Living here meant being asked to help: with the festival, with a neighbour's roof, with the shop that had no successor. Remote work brings people to a place. Local work is what keeps them. In 2050 I think most people here will have three small jobs instead of one big one.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>同じ調査で、医療・福祉の雇用者のテレワーク経験者は6.4%だった <sup><a class="ref" href="#src-19">[19]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>移住後2年は東京の仕事をオンラインで続け、それから辞めた。ここに住むとは、頼まれることだった。祭り、隣の屋根、後継ぎのいない店。リモートワークは人を連れてくる。人をとどめるのは地元の仕事だ。2050年、ここの人の多くは、大きな仕事1つではなく小さな仕事を3つ持っていると思う。</p></div></div>
+</div>
+</details>
+
+<details class="q" id="q4">
+<summary><span class="qnum">4</span><span>What makes a place worth living in?<small class="ja">「住みたい場所」の条件は何か</small></span><span class="chev">▶</span></summary>
+<div class="q-body">
+<div class="persp"><h3>🏛️ Government officer<small class="ja">政府の地方創生担当</small></h3>
+<p><span class="tag f">Fact</span>The basic concept describes its goals as a "strong" economy, a "rich" living environment, and a "new and enjoyable" Japan, and says it wants regions that young people and women will choose <sup><a class="ref" href="#src-3">[3]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>There is a floor: a clinic you can reach, a school, a way to move without a car, a signal on your phone. Below that floor, nobody stays. Above it, what matters is pride: can you tell a visitor, in one sentence, why your place is good? Policy can build the floor. Only residents can build the pride.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>基本構想は目指す姿を「強い」経済、「豊かな」生活環境、「新しい・楽しい」日本とし、若者や女性にも選ばれる地方を掲げる <sup><a class="ref" href="#src-3">[3]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>最低線がある。通える診療所、学校、車なしで動ける手段、携帯の電波。それを下回れば誰も残らない。その上で効くのは誇りだ。訪ねてきた人に、自分の土地の良さを一文で言えるか。最低線は政策でつくれる。誇りは住民にしかつくれない。</p></div></div>
+<div class="persp"><h3>⚡ Energy systems engineer<small class="ja">エネルギーシステム技術者</small></h3>
+<p><span class="tag f">Fact</span>The Strategic Energy Plan lists "coexistence with local communities" among the main challenges for expanding renewable energy <sup><a class="ref" href="#src-21">[21]</a></sup>. In the government's cost review, small hydro is assumed to run at a capacity factor of 54.4% and geothermal at 83% <sup><a class="ref" href="#src-14">[14]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>For me a good place is one where the lights and the heat stay on when the main grid fails. People do not notice energy until it stops. A community that can see its own source, the steam, the water wheel, the wood store, trusts it more than a wire from far away. Visible energy is part of feeling safe at home.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>エネルギー基本計画は、再エネ拡大の主な課題の一つに「地域との共生」を挙げる <sup><a class="ref" href="#src-21">[21]</a></sup>。国のコスト検証は設備利用率を小水力54.4%、地熱83%と置く <sup><a class="ref" href="#src-14">[14]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>私にとって良い場所とは、送電網が止まっても明かりと暖房が続く場所だ。人はエネルギーが止まるまで気づかない。湯けむり、水車、薪棚。自分たちの源が見える集落は、遠くから来る電線よりそれを信頼する。見えるエネルギーは、家で安心できることの一部である。</p></div></div>
+<div class="persp"><h3>💰 Investor<small class="ja">地域に投資する投資家</small></h3>
+<p><span class="tag f">Fact</span>In 2024 the Tokyo area had a net inflow of about 119,000 people, and most of that inflow was people in their late teens and twenties <sup><a class="ref" href="#src-10">[10]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>Young people do not leave because the countryside is bad. They leave because the city has more options: jobs, partners, schools, second chances. A place worth living in is a place with options. I do not believe money brings young people. I have seen the opposite: where a few young people start something, money follows within three years.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>2024年の東京圏は約11.9万人の転入超過で、その大半は10代後半と20代だった <sup><a class="ref" href="#src-10">[10]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>若者は地方が悪いから出るのではない。都市の方が選択肢が多いから出る。仕事、相手、学校、やり直しの機会。住みたい場所とは選択肢のある場所だ。お金が若者を連れてくるとは思わない。私が見てきたのは逆で、数人の若者が何かを始めた所に、3年以内にお金がついてくる。</p></div></div>
+<div class="persp"><h3>🧑‍🔬 AI researcher<small class="ja">AI研究者</small></h3>
+<p><span class="tag f">Fact</span>According to the International Energy Agency, a typical AI-focused data centre uses as much electricity as 100,000 households <sup><a class="ref" href="#src-22">[22]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>By 2050 information is the same everywhere. A child in Naruko and a child in Tokyo have the same tutor. So information stops being a reason to choose a place. What stays scarce is physical: clean water, hot springs, quiet, food you saw growing, people who know your name. Places that are rich in these things were called "inconvenient" in my generation. I think my students will call them rich.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>国際エネルギー機関によれば、典型的なAI向けデータセンターは10万世帯分の電力を使う <sup><a class="ref" href="#src-22">[22]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>2050年、情報はどこでも同じになる。鳴子の子も東京の子も同じ先生に教わる。情報は場所を選ぶ理由でなくなる。希少なまま残るのは物理的なものだ。きれいな水、温泉、静けさ、育つのを見た食べ物、名前を知っている人。それが豊かな場所を、私の世代は「不便」と呼んだ。私の学生たちは「豊か」と呼ぶと思う。</p></div></div>
+<div class="persp"><h3>📜 Historian<small class="ja">歴史学者</small></h3>
+<p><span class="tag f">Fact</span>Osaki City states that the Naruko hot-spring area has nine of the ten types of spring water classified in Japan <sup><a class="ref" href="#src-20">[20]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>People stay where they are part of a story longer than their own life: a craft, a festival, a spring their grandparents used. That is continuity, and it cannot be bought. But I must add the other side. The same close community that holds people can also shut newcomers out. A place worth living in has both a long memory and an open door, and those two pull against each other.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>大崎市は、鳴子温泉郷には国内に10ある泉質のうち9種類があるとしている <sup><a class="ref" href="#src-20">[20]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>人は、自分の一生より長い物語の一部になれる場所にとどまる。工芸、祭り、祖父母が使った湯。それは継続性で、買えない。ただし裏面も言わねばならない。人をつなぎとめる濃い共同体は、新しい人を締め出すこともある。住みたい場所には長い記憶と開いた戸の両方があり、その2つは引っ張り合う。</p></div></div>
+<div class="persp"><h3>🏡 Moved from a city<small class="ja">都市から地方に移住した30代</small></h3>
+<p><span class="tag f">Fact</span>In the same 2025 survey, the most popular destination among people who came for consultation was Gunma, a prefecture near Tokyo. For Gunma, the centre reported that consultations centred on families in their thirties who planned to keep commuting to Tokyo <sup><a class="ref" href="#src-9">[9]</a></sup>.</p>
+<p><span class="tag o">Opinion</span>Many people who "move to the countryside" choose somewhere close to the city. I chose somewhere far. What made it worth it for me was small: someone who says "welcome home", a house that is warm, something I can make with my hands, and being needed. A community can be self-sufficient in energy and still fail all four.</p>
+<div class="jab"><p class="ja"><span class="tag f">事実</span>同じ2025年の調査で、窓口相談者の移住希望地の1位は東京に近い群馬県だった。センターは群馬について、東京への通勤を前提にした30代の子育て世帯の相談が中心だと報告している <sup><a class="ref" href="#src-9">[9]</a></sup>。</p><p class="ja"><span class="tag o">意見</span>「地方に移住する」人には、都市に近い所を選ぶ人が多い。私は遠い所を選んだ。それでよかったと思える理由は小さい。「おかえり」と言う人がいること、家が暖かいこと、自分の手でつくれるものがあること、必要とされること。エネルギーを自給できても、この4つを全部落とす集落はありうる。</p></div></div>
+</div>
+</details>
+
+<div class="card" id="worksheet">
+  <h2>How to write your answer — three labels</h2>
+  <p style="font-size:13.5px;">When you have read the voices, answer as the seventh voice. There is one rule: <b>label every sentence</b> with one of these three.</p>
+  <table class="wk">
+    <tr><th>Label</th><th>Meaning</th><th>Example</th></tr>
+    <tr><td><b>Fact</b><br><span class="ja">事実</span></td><td>You checked it yourself and can show the source. Your own experience counts.<br><span class="ja">自分で確かめ、出典を示せること（自分の経験も可）</span></td><td>“The survey says … (source).” “I have experienced …”</td></tr>
+    <tr><td><b>Hearsay</b><br><span class="ja">伝聞</span></td><td>Someone said so, or it was written somewhere. <b>You have not checked it.</b><br><span class="ja">誰かがそう言っていた。正しいかは未確認</span></td><td>“The investor’s voice said … (not checked).”</td></tr>
+    <tr><td><b>Opinion</b><br><span class="ja">意見</span></td><td>Your interpretation, prediction or value judgment.<br><span class="ja">自分の解釈・予測・価値判断</span></td><td>“I think …” “I would bet on …”</td></tr>
+  </table>
+  <p style="font-size:13.5px; margin-top:12px;"><b>The claim you doubt most.</b> Choose one claim from any voice. Find a primary source (a statistic, a report, a law, or a person you can ask). Write: the claim, what you found, where you found it, and whether you now believe it.</p>
+  <p class="ja" style="margin-top:6px;">一番疑わしい主張を1つ選び、一次情報（統計、報告書、法令、直接聞ける人）で確かめる。書くこと：その主張／わかったこと／出典／いま信じるかどうか。</p>
+</div>
+
+<div class="card" id="submit">
+  <h2>Submit your answer</h2>
+  <p style="font-size:14px; margin-bottom:12px;">Answer two or more of the four questions, in your own words. Submit by the start of class on December 18, and bring your answer with you.<span class="ja">　4問のうち2問以上に、自分の言葉で。12/18の授業開始までに送信し、答えを持参。</span></p>
+  <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSc8ilcZ7aANtjJVeu24aArDxiBCqzqqjiNIW69O2_2zvlM13A/viewform" target="_blank" rel="noopener">📮 Submit your answer (Google Form)　フォームで答えを送る</a>
+</div>
+
+<div class="card">
+  <h2>If you are interested</h2>
+  <p style="font-size:14px;">The same method, applied to your own career: <a href="../career-design/en/" style="color:#2b6a7c;font-weight:700;">7 Questions from 10 Perspectives</a> (<a href="../career-design/" style="color:#2b6a7c;">日本語</a>). Optional.<span class="ja">　同じ方法で自分のキャリアを考えるページ（任意）</span></p>
+</div>
+
+<div class="card" id="sources">
+  <h2>Sources</h2>
+  <ol class="src">
+    <li id="src-1">National Institute of Population and Social Security Research (IPSS), population by prefecture 2020–2050 — <a href="https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2025/T12-06.files/sheet001.htm" target="_blank" rel="noopener">https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2025/T12-06.files/sheet001.htm</a></li>
+    <li id="src-2">IPSS, share of population aged 65+ by prefecture 2020–2050 — <a href="https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2024/T12-19.files/sheet003.htm" target="_blank" rel="noopener">https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2024/T12-19.files/sheet003.htm</a></li>
+    <li id="src-3">Cabinet Secretariat, "Regional Revitalization 2.0" basic concept (June 13, 2025) — <a href="https://www.cas.go.jp/jp/seisaku/chihousousei2_0/about/index.html" target="_blank" rel="noopener">https://www.cas.go.jp/jp/seisaku/chihousousei2_0/about/index.html</a> ; summary with targets: <a href="https://www.mlit.go.jp/2chiiki_pf/files/250903_01_jumintouroku.pdf" target="_blank" rel="noopener">https://www.mlit.go.jp/2chiiki_pf/files/250903_01_jumintouroku.pdf</a></li>
+    <li id="src-4">METI / ANRE, outlook for FY2040 energy supply and demand (7th Strategic Energy Plan) — <a href="https://www.meti.go.jp/shingikai/enecho/denryoku_gas/saisei_kano/pdf/074_01_00.pdf" target="_blank" rel="noopener">https://www.meti.go.jp/shingikai/enecho/denryoku_gas/saisei_kano/pdf/074_01_00.pdf</a></li>
+    <li id="src-5">Miyagi Prefecture, "Osaki region at a glance" (April 2026), citing IPSS projections — <a href="https://www.pref.miyagi.jp/documents/18361/medemiruoosaki_20260323_compressed.pdf" target="_blank" rel="noopener">https://www.pref.miyagi.jp/documents/18361/medemiruoosaki_20260323_compressed.pdf</a></li>
+    <li id="src-6">Osaki City, 2020 census results by area — <a href="https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/somubu/somuka/8/15557.html" target="_blank" rel="noopener">https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/somubu/somuka/8/15557.html</a></li>
+    <li id="src-7">Osaki City, population and households by area (resident register, June 1, 2026) — <a href="https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/somubu/somuka/8/15556.html" target="_blank" rel="noopener">https://www.city.osaki.miyagi.jp/shisei/soshikikarasagasu/somubu/somuka/8/15556.html</a></li>
+    <li id="src-8">METI, Energy White Paper 2018, history of primary energy supply — <a href="https://www.enecho.meti.go.jp/about/whitepaper/2018pdf/whitepaper2018pdf_1_1.pdf" target="_blank" rel="noopener">https://www.enecho.meti.go.jp/about/whitepaper/2018pdf/whitepaper2018pdf_1_1.pdf</a></li>
+    <li id="src-9">Furusato Kaiki (Hometown Return) centre, 2025 survey news release (Feb 2026) — <a href="https://www.pref.gunma.jp/uploaded/attachment/690897.pdf" target="_blank" rel="noopener">https://www.pref.gunma.jp/uploaded/attachment/690897.pdf</a></li>
+    <li id="src-10">Cabinet Office, material on the regional migration support programme (Jan 2026) — <a href="https://www.gender.go.jp/policy/chihou_renkei/joho/pdf/kaigi/r07/05-2.pdf" target="_blank" rel="noopener">https://www.gender.go.jp/policy/chihou_renkei/joho/pdf/kaigi/r07/05-2.pdf</a></li>
+    <li id="src-11">Ministry of the Environment, household energy consumption by region (FY2023) — <a href="https://www.env.go.jp/earth/ondanka/kateico2tokei/energy/detail/01/" target="_blank" rel="noopener">https://www.env.go.jp/earth/ondanka/kateico2tokei/energy/detail/01/</a></li>
+    <li id="src-12">METI / ANRE, FIT/FIP purchase prices and periods (official page) — <a href="https://www.enecho.meti.go.jp/category/saving_and_new/saiene/kaitori/fit_kakaku.html" target="_blank" rel="noopener">https://www.enecho.meti.go.jp/category/saving_and_new/saiene/kaitori/fit_kakaku.html</a></li>
+    <li id="src-13">METI, press release on FIT/FIP prices (Mar 2026) — <a href="https://www.meti.go.jp/press/2025/03/20260319004/20260319004.html" target="_blank" rel="noopener">https://www.meti.go.jp/press/2025/03/20260319004/20260319004.html</a></li>
+    <li id="src-14">METI / ANRE, power generation cost review 2024, model plant specifications — <a href="https://www.enecho.meti.go.jp/committee/council/basic_policy_subcommittee/mitoshi/cost_wg/2024/data/06_05.pdf" target="_blank" rel="noopener">https://www.enecho.meti.go.jp/committee/council/basic_policy_subcommittee/mitoshi/cost_wg/2024/data/06_05.pdf</a></li>
+    <li id="src-15">International Energy Agency, *Energy and AI* (2025), energy demand from AI — <a href="https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai" target="_blank" rel="noopener">https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai</a></li>
+    <li id="src-16">Ministry of the Environment, household CO2 survey FY2023 (final) — <a href="https://www.env.go.jp/content/000323408.pdf" target="_blank" rel="noopener">https://www.env.go.jp/content/000323408.pdf</a></li>
+    <li id="src-17">Osaki City, report on regional promotion base facilities (Dec 2020) — <a href="https://www.city.osaki.miyagi.jp/material/files/group/24/oosakishitiikisinnkoukyotennsisetunoarikatahoukokusho.pdf" target="_blank" rel="noopener">https://www.city.osaki.miyagi.jp/material/files/group/24/oosakishitiikisinnkoukyotennsisetunoarikatahoukokusho.pdf</a></li>
+    <li id="src-18">MLIT, telework population survey FY2024 (press release) — <a href="https://www.mlit.go.jp/report/press/toshi03_hh_000165.html" target="_blank" rel="noopener">https://www.mlit.go.jp/report/press/toshi03_hh_000165.html</a> ; regional figures: <a href="https://atmarkit.itmedia.co.jp/ait/articles/2504/01/news060.html" target="_blank" rel="noopener">https://atmarkit.itmedia.co.jp/ait/articles/2504/01/news060.html</a></li>
+    <li id="src-19">MIC / MLIT, telework population survey FY2025 summary — <a href="https://www.soumu.go.jp/main_content/001083319.pdf" target="_blank" rel="noopener">https://www.soumu.go.jp/main_content/001083319.pdf</a></li>
+    <li id="src-20">Osaki City, SDGs Future City plan — <a href="https://www.city.osaki.miyagi.jp/material/files/group/23/sdgsmiraitoshikeikaku1.pdf" target="_blank" rel="noopener">https://www.city.osaki.miyagi.jp/material/files/group/23/sdgsmiraitoshikeikaku1.pdf</a></li>
+    <li id="src-21">JST Science Portal, report on the 7th Strategic Energy Plan (Feb 2025) — <a href="https://scienceportal.jst.go.jp/newsflash/20250227_n01/" target="_blank" rel="noopener">https://scienceportal.jst.go.jp/newsflash/20250227_n01/</a></li>
+    <li id="src-22">International Energy Agency, *Energy and AI*, executive summary — <a href="https://www.iea.org/reports/energy-and-ai/executive-summary" target="_blank" rel="noopener">https://www.iea.org/reports/energy-and-ai/executive-summary</a></li>
+  </ol>
+</div>
+
+<footer>
+  DeSFE Lab — Institute of Fluid Science, Tohoku University<br>
+  <a href="https://www.desfelab.com/" target="_blank" rel="noopener">Suzuki (Anna) Lab</a>
+</footer>
+
+</div>
+</body>
+</html>
